@@ -12,29 +12,29 @@ item,paper_value,my_value,match?,note
 "Kendall tau, flexural, QS",-0.31,-0.31,yes,
 "Kendall tau, flexural, SP",-0.29,-0.29,yes,
 "Test R2, compressive (Table 5), CatBoost",0.9309,0.9309,yes,"RMSE 9.144, MAE 5.550 also match"
-"Test R2, compressive (Table 5), LightGBM",0.9305,,,
-"Test R2, compressive (Table 5), GBM",0.9257,,,
-"Test R2, compressive (Table 5), XGBoost",0.9147,,,
-"Test R2, compressive (Table 5), ExtraTrees",0.8815,,,
-"Test R2, compressive (Table 5), DL",0.8054,,,
+"Test R2, compressive (Table 5), LightGBM",0.9305,0.9305,yes,exact; bagging_function=0.5 kept but ignored by LightGBM (unknown parameter)
+"Test R2, compressive (Table 5), GBM",0.9257,0.9286,yes,random_state=42 (paper unseeded); 3 unseeded runs 0.9279-0.9288; within +/-0.02
+"Test R2, compressive (Table 5), XGBoost",0.9147,0.9147,yes,exact with learning_rate=0.01 (authors' code); Table 4's 0.1 gives 0.9217
+"Test R2, compressive (Table 5), ExtraTrees",0.8815,0.8840,yes,random_state=42 (paper unseeded); 3 unseeded runs 0.8816-0.8864; within +/-0.02
+"Test R2, compressive (Table 5), DL",0.8054,0.8590,no,"outside +/-0.02 (higher); 4x Dense(500)+Dense(1,relu) per authors' code, random_state=42; NN runs vary a lot (CV std 0.06); ranking still last"
 "Test R2, flexural (Table 6), CatBoost",0.921,0.9212,yes,"RMSE 2.663, MAE 1.777 also match"
-"Test R2, flexural (Table 6), XGBoost",0.913,,,
-"Test R2, flexural (Table 6), GBM",0.903,,,
-"Test R2, flexural (Table 6), LightGBM",0.889,,,
-"Test R2, flexural (Table 6), ExtraTrees",0.858,,,
-"Test R2, flexural (Table 6), DL",0.779,,,
+"Test R2, flexural (Table 6), XGBoost",0.913,0.9126,yes,within +/-0.02
+"Test R2, flexural (Table 6), GBM",0.903,0.9024,yes,random_state=42; within +/-0.02
+"Test R2, flexural (Table 6), LightGBM",0.889,0.8888,yes,within +/-0.02
+"Test R2, flexural (Table 6), ExtraTrees",0.858,0.8589,yes,random_state=42; within +/-0.02
+"Test R2, flexural (Table 6), DL",0.779,0.7818,yes,random_state=42; within +/-0.02
 "CV mean R2, compressive (Table 7), CatBoost",0.899,0.899,yes,std 0.0202 vs paper 0.0204
-"CV mean R2, compressive (Table 7), GBM",0.896,,,
-"CV mean R2, compressive (Table 7), XGBoost",0.894,,,
-"CV mean R2, compressive (Table 7), LightGBM",0.890,,,
-"CV mean R2, compressive (Table 7), ExtraTrees",0.871,,,
-"CV mean R2, compressive (Table 7), DL",0.811,,,
+"CV mean R2, compressive (Table 7), GBM",0.896,0.896,yes,std 0.0152; random_state=42
+"CV mean R2, compressive (Table 7), XGBoost",0.894,0.894,yes,std 0.0204 with lr=0.01
+"CV mean R2, compressive (Table 7), LightGBM",0.890,0.890,yes,"0.8897, std 0.0218"
+"CV mean R2, compressive (Table 7), ExtraTrees",0.871,0.869,yes,std 0.0158; random_state=42
+"CV mean R2, compressive (Table 7), DL",0.811,0.813,yes,"0.8126, std 0.0615"
 "CV mean R2, flexural (Table 7), CatBoost",0.865,0.865,yes,std 0.0272 matches
-"CV mean R2, flexural (Table 7), GBM",0.853,,,
-"CV mean R2, flexural (Table 7), XGBoost",0.839,,,
-"CV mean R2, flexural (Table 7), ExtraTrees",0.779,,,
-"CV mean R2, flexural (Table 7), LightGBM",0.772,,,
-"CV mean R2, flexural (Table 7), DL",0.710,,,
+"CV mean R2, flexural (Table 7), GBM",0.853,0.851,yes,std 0.0488
+"CV mean R2, flexural (Table 7), XGBoost",0.839,0.839,yes,std 0.0427
+"CV mean R2, flexural (Table 7), ExtraTrees",0.779,0.779,yes,std 0.0951
+"CV mean R2, flexural (Table 7), LightGBM",0.772,0.772,yes,std 0.0703
+"CV mean R2, flexural (Table 7), DL",0.710,0.667,no,std 0.1516; outside +/-0.02 (-0.043); NN runs vary a lot
 "Mean |SHAP|, compressive, Age",14.42,,,
 "Mean |SHAP|, compressive, S",6.98,,,
 "Mean |SHAP|, compressive, SSV",5.26,,,
