@@ -11,13 +11,13 @@ item,paper_value,my_value,match?,note
 "Kendall tau, flexural, Age",0.21,0.21,yes,
 "Kendall tau, flexural, QS",-0.31,-0.31,yes,
 "Kendall tau, flexural, SP",-0.29,-0.29,yes,
-"Test R2, compressive (Table 5), CatBoost",0.9309,,,
+"Test R2, compressive (Table 5), CatBoost",0.9309,0.9309,yes,"RMSE 9.144, MAE 5.550 also match"
 "Test R2, compressive (Table 5), LightGBM",0.9305,,,
 "Test R2, compressive (Table 5), GBM",0.9257,,,
 "Test R2, compressive (Table 5), XGBoost",0.9147,,,
 "Test R2, compressive (Table 5), ExtraTrees",0.8815,,,
 "Test R2, compressive (Table 5), DL",0.8054,,,
-"Test R2, flexural (Table 6), CatBoost",0.921,,,
+"Test R2, flexural (Table 6), CatBoost",0.921,0.9212,yes,"RMSE 2.663, MAE 1.777 also match"
 "Test R2, flexural (Table 6), XGBoost",0.913,,,
 "Test R2, flexural (Table 6), GBM",0.903,,,
 "Test R2, flexural (Table 6), LightGBM",0.889,,,
@@ -29,7 +29,7 @@ item,paper_value,my_value,match?,note
 "CV mean R2, compressive (Table 7), LightGBM",0.890,,,
 "CV mean R2, compressive (Table 7), ExtraTrees",0.871,,,
 "CV mean R2, compressive (Table 7), DL",0.811,,,
-"CV mean R2, flexural (Table 7), CatBoost",0.865,,,
+"CV mean R2, flexural (Table 7), CatBoost",0.865,0.865,yes,std 0.0272 matches
 "CV mean R2, flexural (Table 7), GBM",0.853,,,
 "CV mean R2, flexural (Table 7), XGBoost",0.839,,,
 "CV mean R2, flexural (Table 7), ExtraTrees",0.779,,,
