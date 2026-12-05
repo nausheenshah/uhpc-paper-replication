@@ -23,7 +23,7 @@ item,paper_value,my_value,match?,note
 "Test R2, flexural (Table 6), LightGBM",0.889,,,
 "Test R2, flexural (Table 6), ExtraTrees",0.858,,,
 "Test R2, flexural (Table 6), DL",0.779,,,
-"CV mean R2, compressive (Table 7), CatBoost",0.899,,,
+"CV mean R2, compressive (Table 7), CatBoost",0.899,0.899,yes,std 0.0202 vs paper 0.0204
 "CV mean R2, compressive (Table 7), GBM",0.896,,,
 "CV mean R2, compressive (Table 7), XGBoost",0.894,,,
 "CV mean R2, compressive (Table 7), LightGBM",0.890,,,
