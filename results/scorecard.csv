@@ -43,8 +43,8 @@ item,paper_value,my_value,match?,note
 "Mean |SHAP|, flexural, SP",1.64,1.61,close,0.03 below paper; Age and SSV match exactly; possibly SHAP library version
 "Fiber ranking at 3%, compressive",SSV > PPV > BV > GV,,,
 "Fiber ranking at 3%, flexural",SSV > GV > BV > PPV,,,
-"Uncertainty (Table 9), compressive, mean (MPa)",129.6,,,
-"Uncertainty (Table 9), compressive, interval (MPa)",125.5-133.6,,,
+"Uncertainty (Table 9), compressive, mean (MPa)",129.6,129.2,yes,"100 mixes, seed 42; ballpark match"
+"Uncertainty (Table 9), compressive, interval (MPa)",125.5-133.6,122.3-136.0,no,wider: std 34.8 vs paper's implied ~20.7 (never <=21 over 200 random draws); uncertainty 10.6% vs ~6%
 "Uncertainty (Table 9), flexural, mean (MPa)",27.9,,,
 "Uncertainty (Table 9), flexural, interval (MPa)",26.6-29.2,,,
 "GUI example mix, compressive (MPa)",150.12,,,
