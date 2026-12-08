@@ -1,0 +1,2 @@
+model,target,CV_R2,CV_sd,Train_R2,Test_R2,Test_RMSE,Test_MAE,Split10_mean,Split10_sd,Wins_vs_CatBoost,Train_Test_gap,params
+Tuned NN,CS,0.8342445200035972,0.055592066404482,0.9549308292457778,0.8962991598355878,11.20209835944925,7.43370242697655,0.8262325048383262,0.050719178785499565,0,0.058631669410189935,"{""hidden"": [256, 128], ""output_activation"": ""relu"", ""scale_y"": false, ""early_stopping"": false, ""patience"": 25, ""epochs"": 250, ""batch_size"": 5, ""l2"": 0.01, ""dropout"": 0.0, ""lr"": 0.001, ""reduce_lr"": true}"

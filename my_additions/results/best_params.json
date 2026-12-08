@@ -1,0 +1,73 @@
+{
+  "Lasso_CS": {
+    "alpha": 0.46415888336127775
+  },
+  "Lasso_FS": {
+    "alpha": 0.001
+  },
+  "kNN_CS": {
+    "n_neighbors": 4,
+    "p": 1,
+    "weights": "distance"
+  },
+  "kNN_FS": {
+    "n_neighbors": 3,
+    "p": 1,
+    "weights": "uniform"
+  },
+  "ET_CS": {
+    "max_depth": 15,
+    "max_features": 0.5,
+    "min_samples_leaf": 1,
+    "n_estimators": 300
+  },
+  "ET_FS": {
+    "max_depth": null,
+    "max_features": 0.5,
+    "min_samples_leaf": 1,
+    "n_estimators": 500
+  },
+  "RF_CS": {
+    "n_estimators": 800,
+    "min_samples_leaf": 1,
+    "max_features": 1.0,
+    "max_depth": 30
+  },
+  "RF_FS": {
+    "n_estimators": 800,
+    "min_samples_leaf": 1,
+    "max_features": 0.33,
+    "max_depth": 30
+  },
+  "NN_CS": {
+    "hidden": [
+      256,
+      128
+    ],
+    "output_activation": "relu",
+    "scale_y": false,
+    "early_stopping": false,
+    "patience": 25,
+    "epochs": 250,
+    "batch_size": 5,
+    "l2": 0.01,
+    "dropout": 0.0,
+    "lr": 0.001,
+    "reduce_lr": true
+  },
+  "NN_FS": {
+    "hidden": [
+      64
+    ],
+    "output_activation": null,
+    "scale_y": false,
+    "early_stopping": false,
+    "patience": 25,
+    "epochs": 250,
+    "batch_size": 5,
+    "l2": 0.01,
+    "dropout": 0.0,
+    "lr": 0.001,
+    "reduce_lr": false
+  }
+}

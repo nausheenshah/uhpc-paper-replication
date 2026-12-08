@@ -1,0 +1,2 @@
+model,target,CV_R2,CV_sd,Train_R2,Test_R2,Test_RMSE,Test_MAE,Split10_mean,Split10_sd,Wins_vs_CatBoost,Train_Test_gap,params
+k-NN + SelectKBest,FS,0.6765728698107533,0.0935141639761682,0.9677803608032447,0.6597723688101786,5.533300155654139,3.3922734163307227,0.7789958251614737,0.06558601371247605,0,0.30800799199306605,"{""knn__n_neighbors"": 6, ""knn__p"": 1, ""knn__weights"": ""distance"", ""sel__k"": 10}"

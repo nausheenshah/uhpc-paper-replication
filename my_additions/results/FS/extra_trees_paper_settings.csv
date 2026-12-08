@@ -1,0 +1,2 @@
+model,target,CV_R2,CV_sd,Train_R2,Test_R2,Test_RMSE,Test_MAE,Split10_mean,Split10_sd,Wins_vs_CatBoost,Train_Test_gap,params
+Extra Trees (paper settings),FS,0.7854363298698186,0.07082295752446148,0.986931269066074,0.8545324413224682,3.618116225988449,2.3935542517534625,0.8488580706399945,0.04040537272161321,1,0.13239882774360578,"{""max_depth"": 40, ""max_features"": ""log2"", ""n_estimators"": 100}"

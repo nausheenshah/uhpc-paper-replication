@@ -1,0 +1,2 @@
+model,target,CV_R2,CV_sd,Train_R2,Test_R2,Test_RMSE,Test_MAE,Split10_mean,Split10_sd,Wins_vs_CatBoost,Train_Test_gap,params
+Random Forest,CS,0.8763336347068371,0.023175735208677856,0.966781559585742,0.9139814295207805,10.202447169674675,6.519570837978906,0.8962940296840118,0.017368394175479727,0,0.052800130064961426,"{""n_estimators"": 800, ""min_samples_leaf"": 1, ""max_features"": 1.0, ""max_depth"": 30}"

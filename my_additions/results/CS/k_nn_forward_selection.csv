@@ -1,0 +1,2 @@
+model,target,CV_R2,CV_sd,Train_R2,Test_R2,Test_RMSE,Test_MAE,Split10_mean,Split10_sd,Wins_vs_CatBoost,Train_Test_gap,params
+k-NN + forward selection,CS,0.8060810046716508,0.04839730015878556,0.9405724606306128,0.8194052867483071,14.782938169805313,10.441366071047868,0.8454747083743233,0.04785593302875968,0,0.12116717388230569,"{""n_neighbors"": 4, ""p"": 1, ""weights"": ""distance""}"
