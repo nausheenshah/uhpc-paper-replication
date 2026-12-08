@@ -35,12 +35,12 @@ item,paper_value,my_value,match?,note
 "CV mean R2, flexural (Table 7), ExtraTrees",0.779,0.779,yes,std 0.0951
 "CV mean R2, flexural (Table 7), LightGBM",0.772,0.772,yes,std 0.0703
 "CV mean R2, flexural (Table 7), DL",0.710,0.667,no,std 0.1516; outside +/-0.02 (-0.043); NN runs vary a lot
-"Mean |SHAP|, compressive, Age",14.42,,,
-"Mean |SHAP|, compressive, S",6.98,,,
-"Mean |SHAP|, compressive, SSV",5.26,,,
-"Mean |SHAP|, flexural, Age",3.67,,,
-"Mean |SHAP|, flexural, SSV",3.47,,,
-"Mean |SHAP|, flexural, SP",1.64,,,
+"Mean |SHAP|, compressive, Age",14.42,14.42,yes,
+"Mean |SHAP|, compressive, S",6.98,6.98,yes,
+"Mean |SHAP|, compressive, SSV",5.26,5.26,yes,
+"Mean |SHAP|, flexural, Age",3.67,3.67,yes,
+"Mean |SHAP|, flexural, SSV",3.47,3.47,yes,"Fig. 15b text says SF is 2nd; data: SSV 2nd, SF rank 8 (0.77)"
+"Mean |SHAP|, flexural, SP",1.64,1.61,close,0.03 below paper; Age and SSV match exactly; possibly SHAP library version
 "Fiber ranking at 3%, compressive",SSV > PPV > BV > GV,,,
 "Fiber ranking at 3%, flexural",SSV > GV > BV > PPV,,,
 "Uncertainty (Table 9), compressive, mean (MPa)",129.6,,,
